@@ -15,3 +15,10 @@ updates:
       connectrpc:
         patterns:
           - "@connectrpc/*"
+      # Protobuf-ES packages are released in lockstep, and the generated
+      # code from protoc-gen-es must match the runtime version.
+      protobuf-es:
+        patterns:
+          - "@bufbuild/protobuf"
+          - "@bufbuild/protoc-gen-es"
+          - "@bufbuild/protoplugin"
