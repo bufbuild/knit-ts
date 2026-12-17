@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@bufbuild/license-header": "^0.0.4",
     "turbo": "^2.11.14",
     "typescript": "^7.0.2",
