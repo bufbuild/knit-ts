@@ -29,11 +29,11 @@ importers:
         specifier: ^2.17.0
         version: 2.17.0
       '@connectrpc/connect':
-        specifier: ^2.3.2
-        version: 2.3.2(@bufbuild/protobuf@2.17.0)
+        specifier: ^2.4.1
+        version: 2.4.1(@bufbuild/protobuf@2.17.0)
       '@connectrpc/connect-web':
-        specifier: ^2.3.2
-        version: 2.3.2(@bufbuild/protobuf@2.17.0)(@connectrpc/connect@2.3.2)
+        specifier: ^2.4.1
+        version: 2.4.1(@bufbuild/protobuf@2.17.0)(@connectrpc/connect@2.4.1)
     devDependencies:
       '@buf/bufbuild_knit.bufbuild_es':
         specifier: 2.12.0-20250213130123-9561c696fd69.1
@@ -360,18 +360,18 @@ packages:
     dev: true
     optional: true
 
-  /@connectrpc/connect-web@2.3.2(@bufbuild/protobuf@2.17.0)(@connectrpc/connect@2.3.2):
-    resolution: {integrity: sha512-ogSvq6s6ZLa31jACW4gLSBCm4xdHNbMpXIYE2qkOnydLKbs4Wed4d/hgpXNX4pOQL++RZ+rauGKF/UjlSSyimQ==}
+  /@connectrpc/connect-web@2.4.1(@bufbuild/protobuf@2.17.0)(@connectrpc/connect@2.4.1):
+    resolution: {integrity: sha512-qN6zu6WfL4rGUf+1EoMzU+TwV8UlBq2HDhXw/5DKAzmTQn1uLcPWBH29gi1wfB7Q17Yu3Lj+fAPXkjw6dsvD2Q==}
     peerDependencies:
       '@bufbuild/protobuf': ^2.7.0
-      '@connectrpc/connect': 2.3.2
+      '@connectrpc/connect': 2.4.1
     dependencies:
       '@bufbuild/protobuf': 2.17.0
-      '@connectrpc/connect': 2.3.2(@bufbuild/protobuf@2.17.0)
+      '@connectrpc/connect': 2.4.1(@bufbuild/protobuf@2.17.0)
     dev: false
 
-  /@connectrpc/connect@2.3.2(@bufbuild/protobuf@2.17.0):
-    resolution: {integrity: sha512-xW3AvCokl4BSnf8V5aiucC+W7Z/c1rtc3vIw5kZNVEWt74kt0yRFUtQOHOXvbBH/J7X99jZMyZxYOOvKzOFrHQ==}
+  /@connectrpc/connect@2.4.1(@bufbuild/protobuf@2.17.0):
+    resolution: {integrity: sha512-Ks663P4Zr4+VEkiw5MNW0egdpZ7u6XBN2SIeWilzQr83/wgoxc4N2tILJhFdj7HH4i3XfrTZwvkK9OTiiuk7RA==}
     peerDependencies:
       '@bufbuild/protobuf': ^2.7.0
     dependencies:
