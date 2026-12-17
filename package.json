@@ -28,7 +28,7 @@
     "@bufbuild/license-header": "^0.0.4",
     "turbo": "^2.11.14",
     "typescript": "^7.0.2",
-    "@arethetypeswrong/cli": "^0.18.5"
+    "@arethetypeswrong/cli": "^0.18.6"
   },
   "engines": {
     "node": ">=18.16.0",
