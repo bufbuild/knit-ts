@@ -62,7 +62,7 @@
     "@bufbuild/knit-test-spec": "workspace:*",
     "tsconfig": "workspace:*",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "files": [
     "dist/**"
